@@ -1,4 +1,4 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 
 import android.content.Intent
 import android.net.Uri
@@ -15,9 +15,9 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.example.homeworkscan.data.DataManager
-import com.example.homeworkscan.data.ExcelHelper
-import com.example.homeworkscan.databinding.ActivityMainBinding
+import cn.blbkr.homeworkscan.data.DataManager
+import cn.blbkr.homeworkscan.data.ExcelHelper
+import cn.blbkr.homeworkscan.databinding.ActivityMainBinding
 import java.io.File
 /*
  * 学生扫码作业提交与成绩统计（Android 版）
@@ -56,6 +56,12 @@ class MainActivity : AppCompatActivity() {
                     "application/octet-stream"
                 )
             )
+        }
+        binding.btnMerge.setOnClickListener {
+            startActivity(Intent(this, MergeSheetsActivity::class.java))
+        }
+        binding.btnHistory.setOnClickListener {
+            startActivity(Intent(this, ExportHistoryActivity::class.java))
         }
     }
 

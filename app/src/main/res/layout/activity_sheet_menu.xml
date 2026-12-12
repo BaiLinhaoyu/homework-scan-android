@@ -42,6 +42,15 @@
         android:backgroundTint="#4CAF50" />
 
     <Button
+        android:id="@+id/btnStats"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginTop="16dp"
+        android:text="📊 统计图表"
+        android:textSize="18sp"
+        android:backgroundTint="#9C27B0" />
+
+    <Button
         android:id="@+id/btnBack"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

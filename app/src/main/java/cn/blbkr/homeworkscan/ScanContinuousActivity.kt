@@ -1,4 +1,4 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 /*
  * 学生扫码作业提交与成绩统计（Android 版）
  * Copyright (C) 2026 白林不可燃
@@ -16,8 +16,8 @@ import androidx.camera.core.ImageAnalysis
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.core.content.ContextCompat
-import com.example.homeworkscan.data.DataManager
-import com.example.homeworkscan.databinding.ActivityScanContinuousBinding
+import cn.blbkr.homeworkscan.data.DataManager
+import cn.blbkr.homeworkscan.databinding.ActivityScanContinuousBinding
 import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.common.InputImage

@@ -26,6 +26,9 @@
             </intent-filter>
         </activity>
         <activity android:name=".SheetMenuActivity" />
+        <activity android:name=".StatsActivity" />
+        <activity android:name=".MergeSheetsActivity" />
+        <activity android:name=".ExportHistoryActivity" />
         <activity android:name=".HomeworkActivity" />
         <activity android:name=".ScoreActivity" />
         <activity android:name=".DingTalkExportActivity" />

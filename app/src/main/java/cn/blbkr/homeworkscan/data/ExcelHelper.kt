@@ -1,4 +1,4 @@
-package com.example.homeworkscan.data
+package cn.blbkr.homeworkscan.data
 
 import org.apache.poi.ss.usermodel.CellType
 import org.apache.poi.ss.usermodel.DataFormatter

@@ -1,4 +1,4 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 
 import android.os.Bundle
 import androidx.annotation.OptIn
@@ -9,7 +9,7 @@ import androidx.camera.core.ImageAnalysis
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.core.content.ContextCompat
-import com.example.homeworkscan.databinding.ActivityScanBinding
+import cn.blbkr.homeworkscan.databinding.ActivityScanBinding
 import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.common.InputImage

@@ -1,4 +1,4 @@
-package com.example.homeworkscan.data
+package cn.blbkr.homeworkscan.data
 
 import java.io.File
 /*

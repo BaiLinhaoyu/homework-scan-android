@@ -1,4 +1,4 @@
-package com.example.homeworkscan.data
+package cn.blbkr.homeworkscan.data
 
 /** 学生信息，字段与原 Python 版一致 */
 data class Student(

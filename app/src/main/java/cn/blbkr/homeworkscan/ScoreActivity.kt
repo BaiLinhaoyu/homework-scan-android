@@ -1,4 +1,4 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 
 import android.Manifest
 import android.content.Intent
@@ -18,11 +18,11 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.example.homeworkscan.data.DataManager
-import com.example.homeworkscan.data.ExcelHelper
-import com.example.homeworkscan.data.Student
-import com.example.homeworkscan.databinding.ActivityScoreBinding
-import com.example.homeworkscan.util.ShareHelper
+import cn.blbkr.homeworkscan.data.DataManager
+import cn.blbkr.homeworkscan.data.ExcelHelper
+import cn.blbkr.homeworkscan.data.Student
+import cn.blbkr.homeworkscan.databinding.ActivityScoreBinding
+import cn.blbkr.homeworkscan.util.ShareHelper
 /*
  * 学生扫码作业提交与成绩统计（Android 版）
  * Copyright (C) 2026 白林不可燃

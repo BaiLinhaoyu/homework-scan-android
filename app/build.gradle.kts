@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.homeworkscan"
+    namespace = "cn.blbkr.homeworkscan"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.homeworkscan"
+        applicationId = "cn.blbkr.homeworkscan"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

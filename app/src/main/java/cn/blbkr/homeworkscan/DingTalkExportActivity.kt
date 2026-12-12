@@ -1,14 +1,14 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 
 import android.os.Bundle
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import com.example.homeworkscan.data.DataManager
-import com.example.homeworkscan.data.DingTalkAnalyzer
-import com.example.homeworkscan.data.ExcelHelper
-import com.example.homeworkscan.databinding.ActivityDingtalkBinding
-import com.example.homeworkscan.util.ShareHelper
+import cn.blbkr.homeworkscan.data.DataManager
+import cn.blbkr.homeworkscan.data.DingTalkAnalyzer
+import cn.blbkr.homeworkscan.data.ExcelHelper
+import cn.blbkr.homeworkscan.databinding.ActivityDingtalkBinding
+import cn.blbkr.homeworkscan.util.ShareHelper
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

@@ -1,4 +1,4 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 
 import android.Manifest
 import android.content.BroadcastReceiver
@@ -22,12 +22,12 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.example.homeworkscan.data.DataManager
-import com.example.homeworkscan.data.ExcelHelper
-import com.example.homeworkscan.data.StatusConfig
-import com.example.homeworkscan.data.Student
-import com.example.homeworkscan.databinding.ActivityHomeworkBinding
-import com.example.homeworkscan.util.ShareHelper
+import cn.blbkr.homeworkscan.data.DataManager
+import cn.blbkr.homeworkscan.data.ExcelHelper
+import cn.blbkr.homeworkscan.data.StatusConfig
+import cn.blbkr.homeworkscan.data.Student
+import cn.blbkr.homeworkscan.databinding.ActivityHomeworkBinding
+import cn.blbkr.homeworkscan.util.ShareHelper
 
 /** 作业统计页：支持连续扫码，点击学生改状态，导出走系统分享 */
 class HomeworkActivity : AppCompatActivity() {

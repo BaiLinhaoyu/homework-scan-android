@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <paths>
-    <!-- 导出文件写到 cache/shared 目录，通过 FileProvider 分享 -->
+    <!-- 导出文件保存在 files/exports 目录，通过 FileProvider 分享，持久保存可在"导出历史"中再次分享 -->
+    <files-path name="exports" path="exports/" />
+    <!-- 兼容旧版本：早期导出到 cache/shared 的文件仍可分享 -->
     <cache-path name="shared" path="shared/" />
 </paths>

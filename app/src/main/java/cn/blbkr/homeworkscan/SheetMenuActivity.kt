@@ -1,11 +1,11 @@
-package com.example.homeworkscan
+package cn.blbkr.homeworkscan
 
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
-import com.example.homeworkscan.data.DataManager
-import com.example.homeworkscan.databinding.ActivitySheetMenuBinding
+import cn.blbkr.homeworkscan.data.DataManager
+import cn.blbkr.homeworkscan.databinding.ActivitySheetMenuBinding
 /*
  * 学生扫码作业提交与成绩统计（Android 版）
  * Copyright (C) 2026 白林不可燃
@@ -38,6 +38,9 @@ class SheetMenuActivity : AppCompatActivity() {
         }
         binding.btnScore.setOnClickListener {
             startActivity(Intent(this, ScoreActivity::class.java).putExtra("sheet", sheetName))
+        }
+        binding.btnStats.setOnClickListener {
+            startActivity(Intent(this, StatsActivity::class.java).putExtra("sheet", sheetName))
         }
         binding.btnBack.setOnClickListener { finish() }
     }
